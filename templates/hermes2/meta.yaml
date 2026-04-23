@@ -1,0 +1,27 @@
+name: Hermes Agent
+description: |
+  Hermes Agent is the self-improving AI agent built by Nous Research. It's the only agent
+  with a built-in learning loop — it creates skills from experience, improves them during use,
+  searches its own past conversations, and builds a deepening model of who you are across sessions.
+
+  Supports Anthropic, OpenAI, OpenRouter, and any OpenAI-compatible endpoint.
+  Includes gateway mode for Telegram, Discord, Slack, and WhatsApp.
+  Full TUI with multiline editing, slash-command autocomplete, and streaming tool output.
+
+changeLog:
+  - date: "2026-04-20"
+    description: "Fix /opt/data permission denied error on container startup caused by recent image user change"
+  - date: "2026-04-01"
+    description: "Initial release with gateway mode, API server, and MCPorter OAuth support"
+
+links:
+  - label: GitHub
+    url: https://github.com/NousResearch/hermes-agent
+  - label: Documentation
+    url: https://hermes-agent.nousresearch.com/docs
+  - label: Docker Hub
+    url: https://hub.docker.com/r/nousresearch/hermes-agent
+
+contributors:
+  - name: thekingchild
+    url: https://github.com/thekingchild
